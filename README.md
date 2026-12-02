@@ -11,7 +11,7 @@ L&D GenAI Associate • Generative AI • Machine Learning & LLMs Applications
 ---
 ## 🚀 About Me
 I'm a **Mathematics graduate** specializing in **Data Science** and **Machine Learning**, interested in making AI practical, accessible, and useful.
-Currently, I work as an **L&D GenAI Associate Intern**, supporting training program, learning content development, and session facilitation to help technical and non-technical professionals understand and apply Generative AI in their work.
+Currently, I work as an **L&D Generative AI Associate**, supporting training program, learning content development, and session facilitation to help technical and non-technical professionals understand and apply Generative AI in their work.
 Alongside my L&D responsibilities, I explore hands-on AI implementation, including machine learning workflows, LLM-based applications, API development, and deployment.
 
 I believe effective AI adoption combines technical understanding, practical implementation, and continuous learning. I'm interested in building useful AI applications while helping others understand how these technologies can support real-world business needs.
