@@ -36,6 +36,7 @@ Exploring practical AI applications tailored to different business functions:
 - **Digital Marketing** — LinkedIn lead generation and marketing workflows
 - **Business Development & Sales** — AI applications for lead qualification and sales productivity
 - **Project Management** — AI-assisted planning, task management, and project workflows
+- **Finance** — AI-assisted budget analysis, financial reporting, and Business Intelligence workflows
 
 ### 🧰 Generative AI Tools & Practical Applications
 - **ChatGPT & Claude** — Exploring capabilities, features, and practical business use cases
@@ -45,38 +46,18 @@ Exploring practical AI applications tailored to different business functions:
 Alongside training, I continue to develop my practical understanding of AI implementation through Python, Machine Learning, LLM-based applications, API development, and deployment.
 
 ---
-### 🛠️ Tech Stack
-#### 💻 Programming Languages
-
+### AI Implementation / 🛠️ Tech Stack
+#### 🤖 Data Science / Machine Learning 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=python,numpy,pandas,sklearn,tensorflow,matplotlib" />
 </p>
 
----
-#### 🤖 AI / Machine Learning
+#### ⚙️ Development /☁️ Deployment & Cloud
+
 <p align="center">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,sklearn,tensorflow,matplotlib" />
+<img src="https://skillicons.dev/icons?i=fastapi,sqlite,vercel" /> <img src="https://go-skill-icons.vercel.app/api/icons?i=streamlit,gradio" />
 </p>
 
----
-#### ⚙️ Backend Development
-<p align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,sqlite" />
-</p>
-
----
-#### ☁️ Deployment & Cloud
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vercel" />
-</p>
-
----
-#### 🎨 Frontend
-<p align="center">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=streamlit" />
-</p>
-
----
 #### 🛠️ Developer Tools
 <p align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
